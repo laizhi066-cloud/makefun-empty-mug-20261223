@@ -1,4 +1,5 @@
 # An empty desk mug texts its owner at 3 p.m. begging for a refill.
+# Dry since noon; the handle has started keeping records.
 import os
 
 LINE = "3 p.m. text: you promised 'one more coffee' at noon. I have been dry for 3 hours and my handle is filing a complaint."
